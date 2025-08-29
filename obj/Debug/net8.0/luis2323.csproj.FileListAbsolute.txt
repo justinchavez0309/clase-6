@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\bin\Debug\net8.0\luis2323.exe
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\bin\Debug\net8.0\luis2323.deps.json
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\bin\Debug\net8.0\luis2323.runtimeconfig.json
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\bin\Debug\net8.0\luis2323.dll
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\bin\Debug\net8.0\luis2323.pdb
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.dll
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\refint\luis2323.dll
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.pdb
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\luis2323.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\Luis--castañeda 4ET variables\class\luis2323\obj\Debug\net8.0\ref\luis2323.dll
